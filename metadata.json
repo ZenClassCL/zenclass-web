@@ -1,0 +1,6 @@
+{
+  "name": "ZenClass ERP",
+  "description": "Plataforma SaaS en la nube de Gestión Escolar Inteligente para Colegios Gratuitos y Pagados. Incluye libro de matrícula, control de asistencia diario/mensual, ficha de estudiantes, control PIE (Dec. 83), convivencia y facturación.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,605 @@
+{
+  "school_workers": [],
+  "school_students": [],
+  "school_teachers": [],
+  "school_courses": [],
+  "school_billing": [],
+  "school_announcements": [],
+  "school_coexistence": [],
+  "school_accountability": [],
+  "school_pie": [],
+  "school_enrollment": [],
+  "school_attendance": [],
+  "school_client_billing": [],
+  "saas_schools": [],
+  "saas_quotes": [],
+  "saas_payments": [],
+  "saas_price_campaigns": [
+    {
+      "id": "PLAN-ESTANDAR",
+      "name": "Plan Estándar",
+      "description": "La suite pedagógica esencial aprobada para la gestión curricular escolar regular.",
+      "isActive": true,
+      "startDate": "2026-03-01",
+      "endDate": "2027-02-28",
+      "planPriceUF": 4.8,
+      "modulePrices": {
+        "matricula": 1.2,
+        "librodigital": 2.4,
+        "justificativos": 1.2
+      },
+      "advantages": [
+        "Libro de Clases Digital Oficial (MINEDUC)",
+        "Control de Asistencia y Reportes",
+        "Soporte Técnico de Lunes a Viernes",
+        "Respaldo de Datos en la Nube"
+      ],
+      "benefits": [
+        "Cumplimiento normativo base garantizado",
+        "Ideal para escuelas de matrícula reducida",
+        "Operación fluida en tablets y computadores"
+      ]
+    },
+    {
+      "id": "PLAN-PRO",
+      "name": "Plan Pro",
+      "description": "Optimizado para establecimientos con foco en el clima de convivencia y programa PIE.",
+      "isActive": true,
+      "startDate": "2026-03-01",
+      "endDate": "2027-02-28",
+      "planPriceUF": 8.5,
+      "modulePrices": {
+        "matricula": 1.5,
+        "librodigital": 2.5,
+        "justificativos": 1,
+        "convivencia": 1.5,
+        "pie": 2
+      },
+      "advantages": [
+        "Todo lo del Plan Estándar",
+        "Bitácora RICE de Convivencia Escolar",
+        "Módulo PIE PACI Decreto 83",
+        "Soporte Prioritario de Alta Velocidad",
+        "Firma Digital Avanzada de Acta"
+      ],
+      "benefits": [
+        "Clima de convivencia escolar digitalizado",
+        "Especialistas PIE y UTP coordinados",
+        "Mayor agilidad en fiscalizaciones de aula"
+      ]
+    },
+    {
+      "id": "PLAN-ULTRA",
+      "name": "Plan Ultra",
+      "description": "El ecosistema integral de nivel gubernamental con finanzas, recaudación de copagos e IA.",
+      "isActive": true,
+      "startDate": "2026-03-01",
+      "endDate": "2027-02-28",
+      "planPriceUF": 13.9,
+      "modulePrices": {
+        "matricula": 1.5,
+        "librodigital": 2.5,
+        "justificativos": 0.9,
+        "convivencia": 1.5,
+        "pie": 2,
+        "superintendencia": 2,
+        "facturacion": 1.5,
+        "access": 1,
+        "advisor": 1
+      },
+      "advantages": [
+        "Todo lo del Plan Pro",
+        "Rendición de Cuentas a la Supereduc",
+        "Recaudación de Copago y Pasarela WebPay",
+        "Asistente IA Hermes Ilimitado",
+        "Configuración de Seguridad Avanzada",
+        "Soporte 24/7 y Ejecutivo Dedicado"
+      ],
+      "benefits": [
+        "Control financiero escolar de extremo a extremo",
+        "Automatización de aranceles y matrículas",
+        "Retroalimentación didáctica docente mediante IA"
+      ]
+    }
+  ],
+  "school_news_ticker": [],
+  "school_diario_mural": [],
+  "school_internal_notifications": [],
+  "saas_admin_history_logs": [],
+  "school_course_schedules_v2_2026": {},
+  "school_course_schedules_2026": {},
+  "school_subject_configs_2026": [
+    {
+      "id": "SUB-1",
+      "name": "Matemática",
+      "totalHours": 4,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "SUB-2",
+      "name": "Lenguaje y Comunicación",
+      "totalHours": 4,
+      "color": "#ef4444"
+    },
+    {
+      "id": "SUB-3",
+      "name": "Inglés",
+      "totalHours": 4,
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "SUB-4",
+      "name": "Ciencias Naturales",
+      "totalHours": 4,
+      "color": "#10b981"
+    },
+    {
+      "id": "SUB-5",
+      "name": "Historia y Geografía",
+      "totalHours": 4,
+      "color": "#f59e0b"
+    },
+    {
+      "id": "SUB-6",
+      "name": "Inserción Social",
+      "totalHours": 2,
+      "color": "#ec4899"
+    },
+    {
+      "id": "SUB-7",
+      "name": "Consumo y Calidad de Vida",
+      "totalHours": 2,
+      "color": "#06b6d4"
+    },
+    {
+      "id": "SUB-8",
+      "name": "Consejo de Curso y Orientación",
+      "totalHours": 1,
+      "color": "#64748b"
+    }
+  ],
+  "school_courses_2026": [],
+  "school_calendar_days_2026": [],
+  "school_diario_mural_2026": [],
+  "school_access_logs": [],
+  "school_students_2026": [
+    {
+      "id": "test",
+      "name": "Test"
+    }
+  ],
+  "school_teachers_2026": [],
+  "school_billing_2026": [],
+  "school_announcements_2026": [],
+  "school_coexistence_2026": [],
+  "school_accountability_2026": [],
+  "school_pie_2026": [],
+  "school_enrollment_2026": [],
+  "school_attendance_2026": [],
+  "school_client_billing_2026": [],
+  "app_theme_mode": "light",
+  "selected_period": "2026",
+  "app_header_visible": true,
+  "app_sidebar_visible": true,
+  "saas_active_school_id": "SCH-001",
+  "school_active_role": "Director",
+  "school_global_schedule_config": {
+    "shifts": [
+      {
+        "id": "morning",
+        "name": "Mañana",
+        "startTime": "08:00"
+      },
+      {
+        "id": "afternoon",
+        "name": "Tarde",
+        "startTime": "13:30"
+      },
+      {
+        "id": "night",
+        "name": "Noche",
+        "startTime": "18:30"
+      },
+      {
+        "id": "full",
+        "name": "Jornada Completa",
+        "startTime": "08:00"
+      }
+    ],
+    "periodDurationDefault": 45,
+    "recesses": [
+      {
+        "id": "R1",
+        "name": "Recreo Corto 1",
+        "durationMinutes": 15
+      },
+      {
+        "id": "R2",
+        "name": "Recreo Corto 2",
+        "durationMinutes": 15
+      }
+    ],
+    "lunchBreak": {
+      "enabled": true,
+      "periodId": "L1",
+      "durationMinutes": 60
+    }
+  },
+  "saas_simulator_config": {
+    "pricePagado": 950,
+    "priceSubvencionado": 700,
+    "priceGratuito": 550,
+    "thresholdPlata": 350,
+    "thresholdOro": 850,
+    "selectedCampaignId": "",
+    "campaignDiscountPercent": 0,
+    "modulePricesCLP": {
+      "matricula": 150,
+      "librodigital": 200,
+      "pie": 300,
+      "convivencia": 150,
+      "superintendencia": 250,
+      "facturacion": 200,
+      "access": 100,
+      "justificativos": 100,
+      "advisor": 150
+    }
+  },
+  "school_period_parameters": {
+    "2026": {
+      "period": "2026",
+      "ufValue": 37950,
+      "utmValue": 66200,
+      "monthlyInterestRate": 1.5,
+      "baseFeePerStudentUF": 0.02,
+      "inflationAdjusmentPercent": 4.5,
+      "monthlyParams": {
+        "Enero": {
+          "month": "Enero",
+          "ufValue": 37950,
+          "utmValue": 66200,
+          "carreraDocenteCLP": 1450000,
+          "ipcPercent": 0.3,
+          "cotizacionAFPPercent": 11.4,
+          "cotizacionSaludPercent": 7,
+          "sueldoMinimoCLP": 460000,
+          "useValueCLP": 124300,
+          "copagoCLP": 45000
+        },
+        "Febrero": {
+          "month": "Febrero",
+          "ufValue": 37985,
+          "utmValue": 66285,
+          "carreraDocenteCLP": 1456000,
+          "ipcPercent": 0.3,
+          "cotizacionAFPPercent": 11.4,
+          "cotizacionSaludPercent": 7,
+          "sueldoMinimoCLP": 460000,
+          "useValueCLP": 124455,
+          "copagoCLP": 45000
+        },
+        "Marzo": {
+          "month": "Marzo",
+          "ufValue": 38020,
+          "utmValue": 66370,
+          "carreraDocenteCLP": 1462000,
+          "ipcPercent": 0.6,
+          "cotizacionAFPPercent": 11.4,
+          "cotizacionSaludPercent": 7,
+          "sueldoMinimoCLP": 460000,
+          "useValueCLP": 124610,
+          "copagoCLP": 45000
+        },
+        "Abril": {
+          "month": "Abril",
+          "ufValue": 38055,
+          "utmValue": 66455,
+          "carreraDocenteCLP": 1468000,
+          "ipcPercent": 0.3,
+          "cotizacionAFPPercent": 11.4,
+          "cotizacionSaludPercent": 7,
+          "sueldoMinimoCLP": 460000,
+          "useValueCLP": 124765,
+          "copagoCLP": 45000
+        },
+        "Mayo": {
+          "month": "Mayo",
+          "ufValue": 38090,
+          "utmValue": 66540,
+          "carreraDocenteCLP": 1474000,
+          "ipcPercent": 0.3,
+          "cotizacionAFPPercent": 11.4,
+          "cotizacionSaludPercent": 7,
+          "sueldoMinimoCLP": 460000,
+          "useValueCLP": 124920,
+          "copagoCLP": 45000
+        },
+        "Junio": {
+          "month": "Junio",
+          "ufValue": 38125,
+          "utmValue": 66625,
+          "carreraDocenteCLP": 1480000,
+          "ipcPercent": 0.3,
+          "cotizacionAFPPercent": 11.4,
+          "cotizacionSaludPercent": 7,
+          "sueldoMinimoCLP": 460000,
+          "useValueCLP": 125075,
+          "copagoCLP": 45000
+        },
+        "Julio": {
+          "month": "Julio",
+          "ufValue": 38160,
+          "utmValue": 66710,
+          "carreraDocenteCLP": 1486000,
+          "ipcPercent": 0.3,
+          "cotizacionAFPPercent": 11.4,
+          "cotizacionSaludPercent": 7,
+          "sueldoMinimoCLP": 500000,
+          "useValueCLP": 125230,
+          "copagoCLP": 45000
+        },
+        "Agosto": {
+          "month": "Agosto",
+          "ufValue": 38195,
+          "utmValue": 66795,
+          "carreraDocenteCLP": 1492000,
+          "ipcPercent": 0.3,
+          "cotizacionAFPPercent": 11.4,
+          "cotizacionSaludPercent": 7,
+          "sueldoMinimoCLP": 500000,
+          "useValueCLP": 125385,
+          "copagoCLP": 45000
+        },
+        "Septiembre": {
+          "month": "Septiembre",
+          "ufValue": 38230,
+          "utmValue": 66880,
+          "carreraDocenteCLP": 1498000,
+          "ipcPercent": 0.5,
+          "cotizacionAFPPercent": 11.4,
+          "cotizacionSaludPercent": 7,
+          "sueldoMinimoCLP": 500000,
+          "useValueCLP": 125540,
+          "copagoCLP": 45000
+        },
+        "Octubre": {
+          "month": "Octubre",
+          "ufValue": 38265,
+          "utmValue": 66965,
+          "carreraDocenteCLP": 1504000,
+          "ipcPercent": 0.3,
+          "cotizacionAFPPercent": 11.4,
+          "cotizacionSaludPercent": 7,
+          "sueldoMinimoCLP": 500000,
+          "useValueCLP": 125695,
+          "copagoCLP": 45000
+        },
+        "Noviembre": {
+          "month": "Noviembre",
+          "ufValue": 38300,
+          "utmValue": 67050,
+          "carreraDocenteCLP": 1510000,
+          "ipcPercent": 0.3,
+          "cotizacionAFPPercent": 11.4,
+          "cotizacionSaludPercent": 7,
+          "sueldoMinimoCLP": 500000,
+          "useValueCLP": 125850,
+          "copagoCLP": 45000
+        },
+        "Diciembre": {
+          "month": "Diciembre",
+          "ufValue": 38335,
+          "utmValue": 67135,
+          "carreraDocenteCLP": 1516000,
+          "ipcPercent": 0.3,
+          "cotizacionAFPPercent": 11.4,
+          "cotizacionSaludPercent": 7,
+          "sueldoMinimoCLP": 500000,
+          "useValueCLP": 126005,
+          "copagoCLP": 45000
+        }
+      }
+    }
+  },
+  "school_active_student_id": "EST-001",
+  "school_is_logged_in": false,
+  "school_brand_text_size": "base",
+  "school_current_email": "pablo.gutierrez@zenclassapp.com",
+  "school_chat": [],
+  "school_role_permissions": {
+    "Sostenedor": [
+      "dashboard",
+      "matricula-lista",
+      "matricula-estadisticas",
+      "matricula-cursos",
+      "matricula-importar",
+      "matricula-nueva",
+      "school-certificates",
+      "attendance-calendar",
+      "access-control-qr",
+      "seguridad-acceso",
+      "reportes",
+      "credentials",
+      "justificativos",
+      "librodigital",
+      "pie",
+      "convivencia",
+      "recursos-humanos-supereduc",
+      "ingresos-supereduc",
+      "gastos-supereduc",
+      "fiscalizaciones-supereduc",
+      "access",
+      "colegio-periodos",
+      "colegio-parametros",
+      "colegio-parametros-periodo",
+      "colegio-soporte",
+      "colegio-suscripcion",
+      "colegio-mensajeria",
+      "colegio-control-acceso",
+      "colegio-infraestructura",
+      "colegio-auditoria",
+      "comunicaciones",
+      "consejo-curso",
+      "directiva-apoderados"
+    ],
+    "Director": [
+      "dashboard",
+      "matricula-lista",
+      "matricula-estadisticas",
+      "matricula-cursos",
+      "matricula-importar",
+      "matricula-nueva",
+      "school-certificates",
+      "attendance-calendar",
+      "access-control-qr",
+      "seguridad-acceso",
+      "reportes",
+      "credentials",
+      "justificativos",
+      "librodigital",
+      "pie",
+      "convivencia",
+      "recursos-humanos-supereduc",
+      "ingresos-supereduc",
+      "gastos-supereduc",
+      "fiscalizaciones-supereduc",
+      "access",
+      "colegio-periodos",
+      "colegio-parametros",
+      "colegio-parametros-periodo",
+      "colegio-soporte",
+      "colegio-suscripcion",
+      "colegio-mensajeria",
+      "colegio-control-acceso",
+      "colegio-infraestructura",
+      "colegio-auditoria",
+      "comunicaciones",
+      "consejo-curso",
+      "directiva-apoderados"
+    ],
+    "UTP": [
+      "dashboard",
+      "matricula-lista",
+      "matricula-estadisticas",
+      "matricula-cursos",
+      "matricula-importar",
+      "matricula-nueva",
+      "school-certificates",
+      "attendance-calendar",
+      "access-control-qr",
+      "seguridad-acceso",
+      "reportes",
+      "credentials",
+      "justificativos",
+      "librodigital",
+      "pie",
+      "comunicaciones",
+      "colegio-soporte",
+      "colegio-infraestructura",
+      "consejo-curso",
+      "directiva-apoderados"
+    ],
+    "Finanzas": [
+      "dashboard",
+      "recursos-humanos-supereduc",
+      "ingresos-supereduc",
+      "gastos-supereduc",
+      "fiscalizaciones-supereduc",
+      "colegio-soporte",
+      "consejo-curso",
+      "directiva-apoderados"
+    ],
+    "Profesor": [
+      "dashboard",
+      "school-certificates",
+      "librodigital",
+      "convivencia",
+      "attendance-calendar",
+      "credentials",
+      "justificativos",
+      "comunicaciones",
+      "colegio-soporte",
+      "consejo-curso",
+      "directiva-apoderados"
+    ],
+    "EspecialistaPIE": [
+      "dashboard",
+      "pie",
+      "convivencia",
+      "colegio-soporte"
+    ],
+    "Convivencia": [
+      "dashboard",
+      "convivencia",
+      "colegio-soporte"
+    ],
+    "Estudiante": [
+      "dashboard",
+      "justificativos",
+      "access-control-qr",
+      "attendance-calendar",
+      "convivencia",
+      "comunicaciones",
+      "consejo-curso"
+    ],
+    "Apoderado": [
+      "dashboard",
+      "justificativos",
+      "attendance-calendar",
+      "convivencia",
+      "comunicaciones",
+      "school-certificates",
+      "facturacion",
+      "directiva-apoderados",
+      "ingresos-supereduc"
+    ],
+    "Portero": [
+      "dashboard",
+      "access-control-qr",
+      "seguridad-acceso",
+      "reportes",
+      "comunicaciones",
+      "colegio-soporte"
+    ],
+    "Personalizado": [
+      "dashboard",
+      "colegio-periodos",
+      "colegio-parametros",
+      "colegio-parametros-periodo",
+      "colegio-soporte",
+      "colegio-suscripcion",
+      "colegio-mensajeria",
+      "colegio-control-acceso",
+      "colegio-infraestructura",
+      "colegio-auditoria"
+    ],
+    "Asistente": [
+      "dashboard",
+      "attendance-calendar",
+      "access-control-qr",
+      "justificativos",
+      "comunicaciones",
+      "colegio-soporte"
+    ],
+    "SaaSAdmin": [
+      "saas-admin",
+      "saas-admin-colegios",
+      "saas-admin-cotizaciones",
+      "saas-admin-cobros",
+      "saas-admin-facturacion",
+      "saas-admin-campanas",
+      "saas-admin-mensajeria",
+      "saas-admin-contratos",
+      "saas-admin-trabajadores",
+      "saas-admin-dashboard-config",
+      "saas-admin-parametros",
+      "saas-admin-perfiles"
+    ]
+  },
+  "school_brand_color": "indigo",
+  "school_current_name": "Pablo Gutiérrez",
+  "school_brand_logo": "/logo.png",
+  "school_brand_slogan": "Compromiso, Excelencia y Espíritu de Servicio Escolar",
+  "school_current_worker_id": "WRK-1782968090051",
+  "school_sige_upload_logs_2026": []
+}

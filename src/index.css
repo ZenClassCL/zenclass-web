@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+@theme {
+  /* Premium Minimalist Palette: Black, White, Grays & Deep Royal Blues */
+  --color-primary: #0f172a;             /* Pure elegant dark charcoal/slate */
+  --color-primary-text: #0f172a;        /* High-readability dark slate for text */
+  --color-secondary-text: #475569;      /* Elegant soft slate grey for metadata and secondary text */
+  --color-accent: #334e68;              /* Elegant Steel Blue for main status and active elements */
+  --color-surface: #ffffff;             /* Pure white surfaces */
+  --color-background: #f8fafc;          /* Sleek extra soft blue-gray background */
+  --color-border: #e2e8f0;              /* Thin soft zinc/slate-style borders */
+
+  /* Map Indigo to elegant slate blue so it matches the theme perfectly */
+  --color-indigo-50: #f1f5f9;
+  --color-indigo-100: #e2e8f0;
+  --color-indigo-200: #cbd5e1;
+  --color-indigo-300: #94a3b8;
+  --color-indigo-400: #64748b;
+  --color-indigo-600: #334155;          /* Slate-Blue */
+  --color-indigo-700: #1e293b;          /* Darker slate */
+  --color-indigo-800: #0f172a;
+  --color-indigo-900: #0f172a;
+}
+
+/* Base custom resets for extreme clean typography */
+html, body {
+  background-color: var(--color-background);
+  color: var(--color-primary-text);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+}
+
+/* --- UNIFIED PREMIUM GEOMETRY & CORNERS --- */
+/* Apply elegant and consistent rounding to interactive controls and cards */
+.card,
+.card-premium,
+.bg-white.border {
+  border-radius: 12px !important;
+  border-color: #e2e8f0 !important;
+}
+
+/* Rounded inputs and buttons */
+button,
+input,
+select,
+textarea,
+[role="button"],
+.btn,
+.button {
+  border-radius: 8px !important;
+}
+
+/* --- UNIFIED TYPOGRAPHY & FONT SIZES --- */
+/* 
+  Compact, clean, and highly professional layout sizing scale.
+  Note: We DO NOT use !important on text color here so that utility classes like
+  text-white, text-indigo-200, or text-amber-300 can easily override them when needed!
+*/
+.colegios-profile h1 {
+  font-size: 1.4rem !important;
+  line-height: 1.75rem !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.025em !important;
+}
+
+.colegios-profile h2 {
+  font-size: 1.15rem !important;
+  line-height: 1.4rem !important;
+  font-weight: 750 !important;
+  letter-spacing: -0.02em !important;
+}
+
+.colegios-profile h3 {
+  font-size: 0.95rem !important;
+  line-height: 1.25rem !important;
+  font-weight: 700 !important;
+}
+
+/* Highly readable body text sizes */
+.colegios-profile p,
+.colegios-profile li,
+.colegios-profile label,
+.colegios-profile th,
+.colegios-profile td {
+  font-size: 0.825rem !important;
+  line-height: 1.25rem !important;
+}
+
+/* Metadata and small badges */
+.colegios-profile .text-xs,
+.colegios-profile .text-\[10px\],
+.colegios-profile .text-2xs,
+.colegios-profile .text-3xs {
+  font-size: 0.725rem !important;
+  line-height: 1rem !important;
+}
+
+/* Snug table padding for dense but readable school records */
+.colegios-profile table td,
+.colegios-profile table th {
+  padding: 0.5rem 0.625rem !important;
+}
+
+/* --- UNIFIED BUTTON COLORS WITH OPTIMAL CONTRAST --- */
+button.bg-indigo-600,
+button.bg-indigo-650,
+button.bg-indigo-700,
+button.bg-indigo-500,
+button.bg-violet-600,
+button.bg-violet-700 {
+  background-color: #1e293b !important; /* Premium deep Slate-Blue */
+  color: #ffffff !important;             /* Crisp white text for perfect readability */
+  font-weight: 700 !important;
+  border-radius: 8px !important;
+  border: 1px solid transparent !important;
+  transition: all 150ms ease !important;
+}
+
+button.bg-indigo-600:hover,
+button.bg-indigo-650:hover,
+button.bg-indigo-700:hover,
+button.bg-indigo-500:hover,
+button.bg-violet-600:hover,
+button.bg-violet-700:hover {
+  background-color: #0f172a !important; /* Elegant dark slate on hover */
+  color: #ffffff !important;
+}
+
+/* Unify secondary / outline buttons with clear gray text and borders */
+button.bg-slate-100,
+button.bg-slate-50,
+button.bg-indigo-50,
+button.bg-violet-50 {
+  background-color: #f1f5f9 !important;
+  color: #334155 !important;
+  border: 1px solid #cbd5e1 !important;
+  font-weight: 600 !important;
+}
+
+button.bg-slate-100:hover,
+button.bg-slate-50:hover,
+button.bg-indigo-50:hover,
+button.bg-violet-50:hover {
+  background-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+/* Success status buttons with optimal contrast */
+button.bg-emerald-600,
+button.bg-emerald-700 {
+  background-color: #059669 !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+}
+
+button.bg-emerald-600:hover,
+button.bg-emerald-700:hover {
+  background-color: #047857 !important;
+}
+
+/* Layout density adjustments */
+.colegios-profile main {
+  padding: 1.25rem 1.5rem !important;
+}
+
+@keyframes toast-progress-bar {
+  from { width: 100%; }
+  to { width: 0%; }
+}
+
+.animate-toast-progress {
+  animation: toast-progress-bar 3.8s linear forwards;
+}

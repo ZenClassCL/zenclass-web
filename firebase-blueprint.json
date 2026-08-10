@@ -1,0 +1,21 @@
+{
+  "entities": {
+    "SystemState": {
+      "title": "SystemState",
+      "description": "System state variables saved by monkey-patched localStorage to support multi-device persistence",
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "object",
+          "description": "The stored data for this state key"
+        }
+      }
+    }
+  },
+  "firestore": {
+    "/system_state/{key}": {
+      "schema": "SystemState",
+      "description": "Database collection for storing serialized application state"
+    }
+  }
+}
